@@ -10,6 +10,40 @@ title: Certifications
   <p class="certs-intro">Training and certifications I'm completing in offensive security, system administration and cloud.</p>
 
   <section class="cert-section">
+    <h2>INE</h2>
+    <div class="cert-grid">
+      <article class="cert-card">
+        <a class="cert-thumb" data-no-popover="true" href="certificados/ejpt-junior-penetration-tester.png" target="_blank" rel="noreferrer">
+          <img src="certificados/ejpt-junior-penetration-tester.png" alt="INE Security certificate — eJPT Junior Penetration Tester" loading="lazy" />
+        </a>
+        <div class="cert-body">
+          <h3 class="cert-title">Junior Penetration Tester (eJPT)</h3>
+          <p class="cert-meta"><span class="cert-issuer">INE Security</span><span class="cert-dot">·</span><span class="cert-date">November 27, 2026</span></p>
+          <p class="cert-desc">Hands-on, browser-based exam covering assessment methodologies, host and network auditing and penetration testing, and web application pentesting.</p>
+          <a class="cert-pdf-link" href="https://www.credential.net/2f52e8bf-f886-4b7f-978a-af2b259b3ab3" target="_blank" rel="noreferrer" data-no-popover="true">View credential</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cert-section">
+    <h2>Microsoft Azure</h2>
+    <div class="cert-grid">
+      <article class="cert-card">
+        <a class="cert-thumb" data-no-popover="true" href="certificados/az-900-azure-fundamentals.png" target="_blank" rel="noreferrer">
+          <img src="certificados/az-900-azure-fundamentals.png" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" loading="lazy" />
+        </a>
+        <div class="cert-body">
+          <h3 class="cert-title">Azure Fundamentals (AZ-900)</h3>
+          <p class="cert-meta"><span class="cert-issuer">Microsoft</span><span class="cert-dot">·</span><span class="cert-date">July 4, 2026</span></p>
+          <p class="cert-desc">Core cloud concepts and Azure services, covering security, identity, governance and pricing fundamentals.</p>
+          <a class="cert-pdf-link" href="certificados/az-900-azure-fundamentals.pdf" target="_blank" rel="noreferrer" data-no-popover="true">View credential (PDF)</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cert-section">
     <h2>Hack4u</h2>
     <div class="cert-grid">
       <article class="cert-card">
@@ -53,27 +87,5 @@ title: Certifications
         </div>
       </article>
     </div>
-  </section>
-
-  <section class="cert-section">
-    <h2>Microsoft Azure</h2>
-    <div class="cert-grid">
-      <article class="cert-card">
-        <a class="cert-thumb" data-no-popover="true" href="certificados/az-900-azure-fundamentals.png" target="_blank" rel="noreferrer">
-          <img src="certificados/az-900-azure-fundamentals.png" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" loading="lazy" />
-        </a>
-        <div class="cert-body">
-          <h3 class="cert-title">Azure Fundamentals (AZ-900)</h3>
-          <p class="cert-meta"><span class="cert-issuer">Microsoft</span><span class="cert-dot">·</span><span class="cert-date">July 4, 2026</span></p>
-          <p class="cert-desc">Core cloud concepts and Azure services, covering security, identity, governance and pricing fundamentals.</p>
-          <a class="cert-pdf-link" href="certificados/az-900-azure-fundamentals.pdf" target="_blank" rel="noreferrer" data-no-popover="true">View credential (PDF)</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="cert-section">
-    <h2>INE</h2>
-    <p class="cert-empty">Coming soon.</p>
   </section>
 </div>
